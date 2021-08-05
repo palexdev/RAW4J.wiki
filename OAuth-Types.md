@@ -1,10 +1,11 @@
 <h2 align="center">OAuth Types</h2>
   
 As of now, RAW4J offers three types of OAuth Flow:  
-1. Userless Flow (aka App Only Auth Flow)
-2. Authentication Code Flow
-2. Script Auth Flow  
+1. [Userless Flow (aka App Only Auth Flow)](#userlessflow)
+2. [Authentication Code Flow](#codeflow)
+2. [Script Auth Flow](#scriptflow)  
   
+<a name="userlessflow"></a>  
 <h3 align="center">Userless Flow (OAuthAppOnlyFlow class)</h3>
   
 This flow is suitable for accessing Reddit API without the authorization from a user. For example, to explore Reddit without logging in.  
@@ -28,6 +29,7 @@ The response will be something like this:
   
 To generate the `device_id` RAW4J uses `UUID.randomUUID()`
   
+<a name="codeflow"></a>  
 <h3 align="center">Authorization Code Flow (OAuthAuthorizationCodeFlow class)</h3>
   
 This flow is suitable for accessing Reddit API with a logged-in user. To let your app access Reddit API and user information, the user must first allow the app to do so.  
@@ -76,6 +78,7 @@ The response will be something like this:
   
 And that's why it's called Code Flow: ```Authorize the App -> Retrieve the code -> Retrieve the access token```  
   
+<a name="scriptflow"></a>  
 <h3 align="center">Script Auth Flow (OAuthScriptFlow class)</h3>
   
 This flow is suitable for bots, for example. This will only work for script type apps, which will ONLY have access to accounts registered as "developers" of the app and require the application to know the user's password.
