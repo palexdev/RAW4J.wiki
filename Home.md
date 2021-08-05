@@ -2,7 +2,7 @@
 
 Here you can see info about the project such as: the progress (how many endpoints have been implemented), info about the main packages and classes, info about API usage and typical cases.
 
-Before that, though, I want to document the different types of OAuth flow that Reddit offers.  
+Before that, though, I want to document the different types of OAuth Flow that Reddit offers.  
 Q: "But why, it's already listed on the official wiki?"  
 A: "I know but to be honest that documentation is quite sh***y for a newcomer"  
   
