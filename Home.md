@@ -7,3 +7,6 @@ Q: "But why, it's already listed on the official wiki?"
 A: "I know but to be honest that documentation is quite sh***y for a newcomer"  
   
 So to quickly understand how the different types work and which to use check the [OAuth Types Page](https://github.com/palexdev/RAW4J/wiki/OAuth-Types)  
+  
+  
+<h2 align="center">API Coverage</h2>
