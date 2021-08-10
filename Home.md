@@ -10,4 +10,4 @@ So to quickly understand how the different types work and which to use check the
   
   
 <h2 align="center">API Coverage</h2>  
-[[Account API|https://github.com/palexdev/RAW4J/wiki/Account-API]]
+1. [[Account API|https://github.com/palexdev/RAW4J/wiki/Account-API]]
