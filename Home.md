@@ -9,4 +9,5 @@ A: "I know but to be honest that documentation is quite sh***y for a newcomer"
 So to quickly understand how the different types work and which to use check the [OAuth Types Page](https://github.com/palexdev/RAW4J/wiki/OAuth-Types)  
   
   
-<h2 align="center">API Coverage</h2>
+<h2 align="center">API Coverage</h2>  
+1. [Account API](https://github.com/palexdev/RAW4J/wiki/Account-API)
