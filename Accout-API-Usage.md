@@ -70,7 +70,7 @@ The UserListRequestBuilder makes use of a cache system so that the navigation is
 Also note that the cache system allows you to specify a fallback action to perform in case of cache miss,
 you can also enable and disable the action with a boolean.
 Every time you call its next and previous methods if first checks if the item is already present in the cache,
-in case it is not, tha resulting action depends on which method you have called.
+in case it is not, the resulting action depends on which method you have called.
 There are two methods for each (two next, two previous), two have no arguments and the other two
 take a UserList as an argument.
 Before explaining the no-arg ones I need to talk about the concept of "current".
@@ -79,8 +79,21 @@ so the current is always the last fetched item.
 No-arg methods check if the current is not null and try to navigate from it, in case it is null or has no next, it
 relies on the fallback action specified (if it's enabled).
 Methods with argument navigate from the passed UserList object, in case of fail (next is null), relies on the fallback action
-specified (if it's enabled).
+specified if it's enabled, otherwise sends a get request to the server.
 Let's see the example...
 */
-UserList nextPage = client.api().userListRequestBuilder()
+UserList nextFriends = client.api().userListRequestBuilder().next();
+/*
+As explained above, this works using the last fetched item,
+if you previously sent another request this won't give you
+the next friends page!!!
+*/
+UserList nextFriends = client.api().userListRequestBuilder().next(prevRetrievedFriends);
+/*
+As explained above, this is the parameterized method, it retrieves
+the next friends page from the previous retrieved (if searched in cache anyway before
+sending a get request)
+*/
+
+// The same examples above apply to "previous" methods as well
 ```  
