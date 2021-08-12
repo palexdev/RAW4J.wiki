@@ -7,7 +7,8 @@
 User loggedUser = client.api().accountApi().getLoggedUser();
 ```  
 
-Note that subsequent calls to the same method will always return the same object as it is stored in memory, if you need to update its data you need to call:
+Note that subsequent calls to the same method will always return the same object as it is stored in memory,
+if you need to update its data you need to call:
 ```java
 User loggedUser = client.api().accountApi().refreshLoggedUser().getLoggedUser();
 ```  
@@ -59,7 +60,8 @@ UserList trusted = client.api().userListRequestBuilder() // This will return an 
         .get(UserListType.TRUSTED) // This will return a new instance of UserList containing trusted users
 
 /*
-Note the UserList are navigable. This means that if you have a lot of friends for example they won't be all listed in the first UserList
+Note the UserList are navigable. This means that if you have a lot of friends for example,
+they won't be all listed in the first UserList
 object, so in order to "go to the next page" you have to...
 */
 UserList prevRetrievedFriends = ...;
