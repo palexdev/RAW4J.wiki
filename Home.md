@@ -11,3 +11,9 @@ So to quickly understand how the different types work and which to use check the
   
 <h2 align="center">API Coverage</h2>  
 1. [[Account API|https://github.com/palexdev/RAW4J/wiki/Account-API]]
+  
+  
+  
+<h2 align="center">API Usage</h2>  
+* 1. [[Obtaining the client|https://github.com/palexdev/RAW4J/wiki/RedditClient]]
+* 2. [[Account API|https://github.com/palexdev/RAW4J/wiki/Account-API-Usage]]
