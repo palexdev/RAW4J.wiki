@@ -16,4 +16,4 @@ So to quickly understand how the different types work and which to use check the
   
 <h2 align="center">RAW4J Usage Examples</h2>  
 - [[Obtaining the client|https://github.com/palexdev/RAW4J/wiki/RedditClient]]<br>
-- [[Account API|https://github.com/palexdev/RAW4J/wiki/Accout-API-Usage]]<br>
+- [[Account API|https://github.com/palexdev/RAW4J/wiki/Account-API-Usage]]<br>
