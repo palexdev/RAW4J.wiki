@@ -80,8 +80,8 @@ When the builder executes a request to the server it sets the "current" property
 so the current is always the last fetched item.
 No-arg methods check if the current is not null and try to navigate from it, in case it is null or has no next, it
 relies on the fallback action specified (if it's enabled).
-Methods with argument navigate from the passed UserList object, in case of fail (next is null), relies on the fallback action
-specified if it's enabled, otherwise sends a get request to the server.
+Methods with argument navigate from the passed UserList object, in case of fail (next is null),
+relies on the fallback action specified if it's enabled, otherwise sends a get request to the server.
 Let's see the example...
 */
 UserList nextFriends = client.api().userListRequestBuilder().next();
