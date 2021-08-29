@@ -4,28 +4,28 @@
   
 #### Get info about the logged user
 ```java
-User loggedUser = client.api().accountApi().getLoggedUser();
+User loggedUser = client.accountApi().getLoggedUser();
 ```  
 
 Note that subsequent calls to the same method will always return the same object as it is stored in memory,
 if you need to update its data you need to call:
 ```java
-User loggedUser = client.api().accountApi().refreshLoggedUser().getLoggedUser();
+User loggedUser = client.accountApi().refreshLoggedUser().getLoggedUser();
 ```  
 
 There's also an alternative way:  
 ```java
-User loggedUser = client.api().accountApi().getMe(); (the first one is preferred though)
+User loggedUser = client.accountApi().getMe(); (the first one is preferred though)
 ```  
   
 #### Get the list of your preferences  
 ```java
-Prefs prefs = client.api().accountApi().getPrefs();
+Prefs prefs = client.accountApi().getPrefs();
 ```  
   
 #### Update your preferences
 ```java
-Prefs newPrefs = client.api().accountApi().updatePrefs() // This will return an instance of PrefsUpdater
+Prefs newPrefs = client.accountApi().updatePrefs() // This will return an instance of PrefsUpdater
         .setPref1(...)
         .setPref2(...)
         .setPref3(...)
@@ -40,23 +40,23 @@ Note that if you retrieved your Prefs before you have two options:
   
 #### Get a summary of your karma per subreddit
 ```java
-KarmaList karmaList = client.api().accountApi().getKarmaList();
+KarmaList karmaList = client.accountApi().getKarmaList();
 ```  
   
 #### Get list of your trophies
 ```java
-TrophyList trophyList = client.api().accountApi().getTrophyList();
+TrophyList trophyList = client.accountApi().getTrophyList();
 ```  
   
 #### Get friends, blocked and trusted users
 ```java
-UserList friends = client.api().userListRequestBuilder() // This will return an instance of UserListRequestBuilder
+UserList friends = client.accountApi().userListRequestBuilder() // This will return an instance of UserListRequestBuilder
         .get(UserListType.FRIENDS) // This will return a new instance of UserList containing your friends
 
-UserList blocked = client.api().userListRequestBuilder() // This will return an instance of UserListRequestBuilder
+UserList blocked = client.accountApi().userListRequestBuilder() // This will return an instance of UserListRequestBuilder
         .get(UserListType.BLOCKED) // This will return a new instance of UserList containing blocked users
 
-UserList trusted = client.api().userListRequestBuilder() // This will return an instance of UserListRequestBuilder
+UserList trusted = client.accountApi().userListRequestBuilder() // This will return an instance of UserListRequestBuilder
         .get(UserListType.TRUSTED) // This will return a new instance of UserList containing trusted users
 
 /*
@@ -84,13 +84,13 @@ Methods with argument navigate from the passed UserList object, in case of fail 
 relies on the fallback action specified if it's enabled, otherwise sends a get request to the server.
 Let's see the example...
 */
-UserList nextFriends = client.api().userListRequestBuilder().next();
+UserList nextFriends = client.accountApi().userListRequestBuilder().next();
 /*
 As explained above, this works using the last fetched item,
 if you previously sent another request this won't give you
 the next friends page!!!
 */
-UserList nextFriends = client.api().userListRequestBuilder().next(prevRetrievedFriends);
+UserList nextFriends = client.accountApi().userListRequestBuilder().next(prevRetrievedFriends);
 /*
 As explained above, this is the parameterized method, it retrieves
 the next friends page from the previous retrieved (if searched in cache anyway before
